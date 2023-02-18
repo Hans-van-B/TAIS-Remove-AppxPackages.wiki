@@ -1,6 +1,6 @@
 ## Howto
 * Press [Start] to read the existing AppxPackages. This will create a row of buttons, one for each AppxPackage.
-_This button will then be disabled_
+_This start button will then be disabled_
 
 * Press any if the buttons on the right to remove that AppxPackage.
 _This button will then be disabled (See the image below)_
