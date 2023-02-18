@@ -9,4 +9,5 @@ _This button will then be disabled (See the image below)_
 
 ![Preview](https://github.com/Hans-van-B/TAIS-Remove-AppxPackages/blob/main/Img/Screenshot%202023-02-17%20163726.png)
 
+## Installation
 * To install the program in the start menu, go to: File, Install
