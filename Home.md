@@ -1,5 +1,5 @@
 ## Howto
-* Press start to read the existing AppxPackages.
+* Press start to read the existing AppxPackages. This will create a row of buttons, one for each AppxPackage.
 _This button will then be disabled_
 
 * Press any if the buttons on the right to remove that AppxPackage.
@@ -10,4 +10,9 @@ _This button will then be disabled (See the image below)_
 ![Preview](https://github.com/Hans-van-B/TAIS-Remove-AppxPackages/blob/main/Img/Screenshot%202023-02-17%20163726.png)
 
 ## Installation
-* To install the program in the start menu, go to: File, Install
+* You don't really need to install this program
+* If you want to have it in the start menu, then install the program with: File, Install
+
+## Update the program
+* There's no automatic update. Simply re-download the exe. You can also re-install it to update the installed version.
+
