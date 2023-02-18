@@ -1,7 +1,8 @@
 ## Howto
-Press start to read the existing AppxPackages
+* Press start to read the existing AppxPackages.
 _This button will then be disabled_
-Press any if the buttons on the right to remove that AppxPackage
+
+* Press any if the buttons on the right to remove that AppxPackage.
 _This button will then be disabled (See the image below)_
 
 ## Application preview
